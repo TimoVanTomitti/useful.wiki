@@ -20,4 +20,10 @@ Wenn der Präfektur und/oder Nahe Chat weg ist
 
   ausgibt
 - Ihr braucht die Group Id des Fehlenden Chats … diese steht in der Meldung
-- Jetzt müsst Ihr die passende Query vorbereiten. Ggf in einem txteditor
+- Jetzt müsst Ihr die passende Query vorbereiten. ggf. in einem txteditor
+  ```
+  DEL chat:g:u:#Group Id#
+  SADD chat:g:u:#Group Id# #SceneID#
+  DEL chat:g:g: #Group Id#
+  SET chat:g:g: #Group Id# "{\"ID\":\"#Group Id#\",\"Name\":\"ncDCO7UHJzO7\",\"Pwd\":\"\",\"GroupType\":10,\"Avatra\":\"\",\"ManagerID\":   \"#SceneID#\",\"Notification\":\"\",\"Introduction\":\"\",\"Members\":null}"
+  ```
