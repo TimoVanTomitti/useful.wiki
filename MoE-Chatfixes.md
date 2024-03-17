@@ -29,11 +29,12 @@ Wenn der Präfektur und/oder Nahe Chat weg ist
   SET chat:g:g: #Group Id# "{\"ID\":\"#Group Id#\",\"Name\":\"ncDCO7UHJzO7\",\"Pwd\":\"\",\"GroupType\":10,\"Avatra\":\"\",\"ManagerID\":   \"#SceneID#\",\"Notification\":\"\",\"Introduction\":\"\",\"Members\":null}"
   ```
 - In meinem Fall:
+
   ```
- DEL chat:g:u:f76358558b2000
-SADD chat:g:u:f76358558b2000 500002
-DEL chat:g:g: f76358558b2000
-SET chat:g:g: f76358558b2000 "{\"ID\":\"f76358558b2000\",\"Name\":\"ncDCO7UHJzO7\",\"Pwd\":\"\",\"GroupType\":10,\"Avatra\":\"\",\"ManagerID\":\"500002\",\"Notification\":\"\",\"Introduction\":\"\",\"Members\":null}"
+  DEL chat:g:u:f76358558b2000
+  SADD chat:g:u:f76358558b2000 500002
+  DEL chat:g:g: f76358558b2000
+  SET chat:g:g: f76358558b2000 "{\"ID\":\"f76358558b2000\",\"Name\":\"ncDCO7UHJzO7\",\"Pwd\":\"\",\"GroupType\":10,\"Avatra\":\"\",\"ManagerID\":\"500002\",\"Notification\":\"\",\"Introduction\":\"\",\"Members\":null}"
   ```
 - Da bei Mir Nahe und Präfektur weg waren brauche ich den Block 2 mal pro SceneServer mit unterschiedlichen #Group Id#
 - Ich weiß nicht ob der Name ncDCO7UHJzO7 relvant ist. 
