@@ -6,7 +6,7 @@ Wenn der Präfektur und/oder Nahe Chat weg ist
 - im Chatfenster vor der Eingabe „Verbinde“ steht
 - wenn die in der Log oder in der Liveausgabe des SceneServers
 
-`USGChatSubsystem:: Join Group No Response, UserId:************, Group Id: f62bbfdff32000, Request Time:2024.03.17-07.00.18`
+  `USGChatSubsystem:: Join Group No Response, UserId:************, Group Id: f62bbfdff32000, Request Time:2024.03.17-07.00.18`
 
   so etwas zu finden ist …
 
