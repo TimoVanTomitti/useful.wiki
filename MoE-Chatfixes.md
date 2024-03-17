@@ -8,6 +8,8 @@ Wenn der Präfektur und/oder Nahe Chat weg ist
 
 `USGChatSubsystem:: Join Group No Response, UserId:************, Group Id: f62bbfdff32000, Request Time:2024.03.17-07.00.18`
 
+  so etwas zu finden ist …
+
 **Lösungsansatz:**
 
 - Ihr benötigt ein Tool mit dem Ihr dann den Redis Eures Clusters eine Query senden könnt. (z.B.: Demo von Navicat 16 for Redis)
