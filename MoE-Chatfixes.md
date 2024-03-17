@@ -1,6 +1,8 @@
-[DE: Wenn der Präfektur und/oder Nahe Chat weg ist](#punkt-3)
-[Springe zu Punkt 3](#punkt-3)
-## [DE: Wenn der Präfektur und/oder Nahe Chat weg ist] (#DE)
+- [DE: Wenn der Präfektur und/oder Nahe Chat weg ist](#DE)
+- [Springe zu Punkt 3](#punkt-3)
+
+## DE
+## Wenn der Präfektur und/oder Nahe Chat weg ist
 
 **Fehler Bild:**
 
